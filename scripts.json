@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T19:08Z",
+ "updated_utc": "2026-12-06T22:02Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -156,6 +156,10 @@
   "B8gfSXOyr6o": {
    "episode": "ep60-akashi-kaikyo-bridge",
    "script": "This bridge got about a metre longer in an earthquake. It's the Akashi Kaikyo Bridge in Japan, and in 1995 it was still being built. The towers stood and the main cables were strung when the Kobe earthquake struck nearby. The ground shifted, and the bridge foundations moved with it. The central span had been planned at one thousand nine hundred and ninety metres. Now the gap between the towers was about eighty centimetres wider. Luckily, the steel deck hadn't been hung yet. So designers made the deck truss longer to fit the new gap. Two panels at mid-span were each made forty centimetres longer. The cables now sagged about 1.3 metres less, and the extra pull stayed within limits. Each cable is over a metre thick, made of 290 strands of 127 wires. The wire was a new, stronger steel than earlier bridges used. The design also allows for winds of about eighty metres per second. Inside each tower, twenty tuned mass dampers of about ten tonnes fight wind-driven shaking. From 1998 until 2022, it had the longest suspension span in the world. And part of that record span was added by an earthquake."
+  },
+  "9tL6hL_IZA8": {
+   "episode": "ep79-tbm-premium",
+   "script": "This machine builds the tunnel behind itself as it digs. It's a tunnel boring machine, and with its trailing gear it can be over a hundred metres long. Those trailing gantries carry the power supply, the pumps and the operator's cabin. Up front, discs and knives on the rotating face break the ground loose. That spoil rides a screw and then a belt all the way back through the machine. Meanwhile, curved concrete segments are brought in through the finished tunnel behind it. At the back, hydraulic rams brace against the last ring and shove the whole machine forward. Once it has moved about one ring's width, the rams pull back to make room. A rotating arm called the erector lifts each segment and sets it in place around the tunnel. A small key segment slides in from the side to close the ring. Rubber gaskets in the joints keep water out. At the tail of the shield, rows of wire brushes packed with grease seal the gap around the ring. Grout is pumped into the space left outside the ring. Then the rams brace against that new ring, and the cycle starts again. Each ring it leaves behind is part of the finished tunnel."
   }
  }
 }
