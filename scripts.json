@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T18:19Z",
+ "updated_utc": "2026-12-06T19:08Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -148,6 +148,14 @@
   "GNcfZS_iNtQ": {
    "episode": "ep37-slipform-paver",
    "script": "This machine leaves a finished concrete road behind it, with no forms at the sides. It's a slipform paver. Trucks dump stiff concrete in front of it. An auger spreads it across, and a plate strikes off the excess. Then vibrators shake it thousands of times a minute. That makes the stiff mix act like a liquid and pack down dense. Behind them, a steel mold slides over it: a pan on top, plates at each edge. As the machine crawls forward, concrete is squeezed out the back in the shape of the slab. Here's the trick. The mix is so stiff that once the shaking stops, it holds its edges on its own. To stay on line, sensors ride along a tight string beside the road. If it drifts, the controls correct its height and steering. When the paver stops, specs require the vibrators to shut off within seconds. Behind the mold, crews drag texture into the surface and spray on curing compound. Typical speed is one to two and a half meters a minute. Slow, but there are no forms to set up or strip. Concrete goes in the front, and a finished road comes out the back."
+  },
+  "7Ctljo0S7P4": {
+   "episode": "ep59-empire-state-speed",
+   "script": "In July 1930, a steel frame in New York rose twenty two floors in twenty two working days. That frame was the Empire State Building. The crews worked regular hours, with no night work. At its fastest, the frame climbed about four and a half floors a week. The trick was logistics, because the site had almost no room to store anything. So steel was ordered just two floors at a time, and arrived as it was needed. It came from Pennsylvania by rail, then barge, then truck. Each piece was marked with the derrick that would lift it. Trucks drove right into the building, and hoists took loads straight off them. On each floor, a small railway loop carried materials in hand pushed carts. One cart held about eight times as much as a wheelbarrow. Bricks went down a chute to a basement hopper, then rode up to the masons. By mid September, the steel stood about one thousand and fifty feet tall. The frame had gone up in about twenty three weeks. From groundbreaking in March 1930 to opening on May 1, 1931, it took four hundred and ten days. Two floors at a time, and a railway on every floor."
+  },
+  "B8gfSXOyr6o": {
+   "episode": "ep60-akashi-kaikyo-bridge",
+   "script": "This bridge got about a metre longer in an earthquake. It's the Akashi Kaikyo Bridge in Japan, and in 1995 it was still being built. The towers stood and the main cables were strung when the Kobe earthquake struck nearby. The ground shifted, and the bridge foundations moved with it. The central span had been planned at one thousand nine hundred and ninety metres. Now the gap between the towers was about eighty centimetres wider. Luckily, the steel deck hadn't been hung yet. So designers made the deck truss longer to fit the new gap. Two panels at mid-span were each made forty centimetres longer. The cables now sagged about 1.3 metres less, and the extra pull stayed within limits. Each cable is over a metre thick, made of 290 strands of 127 wires. The wire was a new, stronger steel than earlier bridges used. The design also allows for winds of about eighty metres per second. Inside each tower, twenty tuned mass dampers of about ten tonnes fight wind-driven shaking. From 1998 until 2022, it had the longest suspension span in the world. And part of that record span was added by an earthquake."
   }
  }
 }
