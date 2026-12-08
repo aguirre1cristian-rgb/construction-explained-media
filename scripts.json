@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T03:15Z",
+ "updated_utc": "2026-12-08T05:25Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -164,6 +164,14 @@
   "9tL6hL_IZA8": {
    "episode": "ep79-tbm-premium",
    "script": "This machine builds the tunnel behind itself as it digs. It's a tunnel boring machine, and with its trailing gear it can be over a hundred metres long. Those trailing gantries carry the power supply, the pumps and the operator's cabin. Up front, discs and knives on the rotating face break the ground loose. That spoil rides a screw and then a belt all the way back through the machine. Meanwhile, curved concrete segments are brought in through the finished tunnel behind it. At the back, hydraulic rams brace against the last ring and shove the whole machine forward. Once it has moved about one ring's width, the rams pull back to make room. A rotating arm called the erector lifts each segment and sets it in place around the tunnel. A small key segment slides in from the side to close the ring. Rubber gaskets in the joints keep water out. At the tail of the shield, rows of wire brushes packed with grease seal the gap around the ring. Grout is pumped into the space left outside the ring. Then the rams brace against that new ring, and the cycle starts again. Each ring it leaves behind is part of the finished tunnel."
+  },
+  "afJR_qDgWmg": {
+   "episode": "ep62-cn-tower-helicopter-antenna",
+   "script": "This helicopter is lowering a steel section onto the very top of Toronto's CN Tower. It's 1975, and the helicopter is a Sikorsky Skycrane called Olga. Why not use a crane? Because the tower's own crane was sitting right where the antenna had to go. So Olga's first job was to fly that crane down, piece by piece. The very first piece jammed on its bolts, and the helicopter was stuck, tied to the tower. Steelworkers burned through the bolts while Olga hovered. By the end, Olga had about fourteen minutes of fuel left. Then the antenna mast went up in about forty steel sections, the heaviest seven to eight tonnes. A pilot in a rear facing seat placed each one within inches. Crews on top bolted each section to the one below. In all, fifty six flights and about thirty thousand bolts. The last section went on April 2, 1975, after three tries. It made the CN Tower the tallest free standing structure in the world. The operator says the helicopter cut about five months off the schedule. A crane needs something to stand on. A helicopter doesn't."
+  },
+  "1t2RN3qR_6Y": {
+   "episode": "ep81-esb-system-premium",
+   "script": "Red-hot rivets, thrown through the air and caught in a can. That's how the Empire State Building's steel frame was put together in 1930. ENR counted thirty-eight riveting gangs working on the frame. Each gang split the work into four jobs. The heater cooked the rivets in a small forge until they glowed cherry red, around nine hundred degrees Celsius. Then he tossed one up to the catcher, who caught it in a metal can. The catcher pushed the rivet through the matching holes in the steel. The bucker-up braced its head with a heavy dolly bar. On the other side, the riveter hammered the hot end with a pneumatic gun, mushrooming it into a second head. Speed mattered: if the rivet cooled too much, the head wouldn't form properly and the rivet wouldn't fill the hole. And here's the clever part. As the rivet cooled, it shrank, pulling the pieces of steel tight together. So each joint wasn't just pinned. It was clamped. Before the gangs got there, temporary bolts held the steel in place for riveting. They worked on narrow planks and scaffolds, hundreds of feet up. Today, high-strength bolts and welding have replaced rivets in new buildings, partly because riveting needed a crew of skilled workers. But look closely at older steel, and you can still see the rounded heads they left behind."
   }
  }
 }
