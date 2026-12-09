@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T19:01Z",
+ "updated_utc": "2026-12-09T05:01Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -172,6 +172,10 @@
   "1t2RN3qR_6Y": {
    "episode": "ep81-esb-system-premium",
    "script": "Red-hot rivets, thrown through the air and caught in a can. That's how the Empire State Building's steel frame was put together in 1930. ENR counted thirty-eight riveting gangs working on the frame. Each gang split the work into four jobs. The heater cooked the rivets in a small forge until they glowed cherry red, around nine hundred degrees Celsius. Then he tossed one up to the catcher, who caught it in a metal can. The catcher pushed the rivet through the matching holes in the steel. The bucker-up braced its head with a heavy dolly bar. On the other side, the riveter hammered the hot end with a pneumatic gun, mushrooming it into a second head. Speed mattered: if the rivet cooled too much, the head wouldn't form properly and the rivet wouldn't fill the hole. And here's the clever part. As the rivet cooled, it shrank, pulling the pieces of steel tight together. So each joint wasn't just pinned. It was clamped. Before the gangs got there, temporary bolts held the steel in place for riveting. They worked on narrow planks and scaffolds, hundreds of feet up. Today, high-strength bolts and welding have replaced rivets in new buildings, partly because riveting needed a crew of skilled workers. But look closely at older steel, and you can still see the rounded heads they left behind."
+  },
+  "itdbH4iFCO0": {
+   "episode": "ep71-rfi-why-it-matters",
+   "script": "This duct is drawn running straight through a steel beam. The drawings clash, and work stops. So how does the crew get an answer fast? They send an RFI, a request for information. It's a written question, usually sent through the general contractor to the architect or engineer. A vague one, like \"please advise,\" leaves the designer to solve it from scratch. A strong RFI asks one clear question. It shows exactly where, with a grid location, a drawing snip or a photo. It proposes a fix, like lowering the duct below the beam. And it says when the answer is needed. That matters, because RFIs pile up. One study of projects with at least 100 RFIs found an average of nearly 800. The median reply took 9.7 days. One estimate put the average cost to handle each one at about a thousand dollars. And an RFI answer is not a change order. If the fix adds cost or time, that usually goes through the contract's change process. The best RFI makes the answer easy: one question, one location, one proposed fix."
   },
   "KQ7KbtZmXQo": {
    "episode": "ep61-venice-wooden-piles",
