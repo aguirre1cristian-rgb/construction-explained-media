@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T05:01Z",
+ "updated_utc": "2026-12-09T21:40Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -180,6 +180,10 @@
   "KQ7KbtZmXQo": {
    "episode": "ep61-venice-wooden-piles",
    "script": "Venice isn't floating. It stands on a forest, planted upside down. Millions of tree trunks, driven tip first into the lagoon mud. Most are short, under three and a half metres, and about fifteen to twenty centimetres thick. They rarely reach firm ground. Instead, they were hammered in tight, several to every square metre. Packed like that, they stiffen the soft mud and cut how far the building settles. The tops were sawn level below the water and covered with a deck of thick planks. Then came a base of dense Istrian stone, to keep lagoon water out of the brick above. So why haven't the trunks rotted away? The fungi and insects that destroy wood need oxygen, and waterlogged mud has almost none. But the piles aren't untouched. Bacteria that need little or no oxygen slowly eat away the wood's cell walls. Samples from across the city show decay in most of the wood, some of it severe. Water fills the emptied cells, so the piles keep their shape, while the packed mud takes more of the load. Under the Rialto Bridge, more than twelve thousand piles have carried its stone arch for over four hundred years. Wood, mud and water work as one system. Keep it that way, and the forest keeps Venice standing."
+  },
+  "Z4LcdQB0KMQ": {
+   "episode": "ep65-bagger-288-road-crossing",
+   "script": "This digging machine weighs thirteen and a half thousand tonnes, and in 2001 it drove across a German motorway. So why didn't Bagger 288 sink into the ground? It's a bucket wheel excavator, finished by Krupp in 1978 for open pit mining. Its wheel is more than twenty metres across, and the machine stands about ninety six metres tall. The answer is underneath. It rides on twelve crawler tracks, in three groups of four, each one about three point eight metres wide. Together, they rest on roughly eight hundred square metres of ground. Divide the weight by that area, and each square metre carries about seventeen tonnes. Engineers call that ground pressure, and here it's about one point seven bar. Squeeze the same weight onto a tenth of the area, and the pressure is ten times higher. In 2001 it had to leave the Hambach mine for Garzweiler, more than twenty kilometres away. So crews prepared the route, with a ramp of earth and gravel up to the A61. At the river Erft, steel pipes went into the channel, covered with rock and gravel. The motorway closed for a few hours one night while it crawled across, at up to ten metres a minute. The whole trip took about three weeks. Big weight, bigger footprint, lower pressure."
   }
  }
 }
