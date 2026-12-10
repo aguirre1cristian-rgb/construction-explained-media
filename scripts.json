@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T21:40Z",
+ "updated_utc": "2026-12-10T10:45Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -184,6 +184,10 @@
   "Z4LcdQB0KMQ": {
    "episode": "ep65-bagger-288-road-crossing",
    "script": "This digging machine weighs thirteen and a half thousand tonnes, and in 2001 it drove across a German motorway. So why didn't Bagger 288 sink into the ground? It's a bucket wheel excavator, finished by Krupp in 1978 for open pit mining. Its wheel is more than twenty metres across, and the machine stands about ninety six metres tall. The answer is underneath. It rides on twelve crawler tracks, in three groups of four, each one about three point eight metres wide. Together, they rest on roughly eight hundred square metres of ground. Divide the weight by that area, and each square metre carries about seventeen tonnes. Engineers call that ground pressure, and here it's about one point seven bar. Squeeze the same weight onto a tenth of the area, and the pressure is ten times higher. In 2001 it had to leave the Hambach mine for Garzweiler, more than twenty kilometres away. So crews prepared the route, with a ramp of earth and gravel up to the A61. At the river Erft, steel pipes went into the channel, covered with rock and gravel. The motorway closed for a few hours one night while it crawled across, at up to ten metres a minute. The whole trip took about three weeks. Big weight, bigger footprint, lower pressure."
+  },
+  "4XVQIbPrD4E": {
+   "episode": "ep68-mixer-drum-keeps-turning",
+   "script": "This concrete truck is stuck in traffic, and its drum is still turning. So why does it never stop? Inside, it can carry around twenty tonnes of wet concrete: stone, sand, cement and water. Left still, that mix starts to separate. The heavy stones sink, and water and cement paste rise toward the top. Engineers call that segregation, and nobody wants it in a slab. So on the road, the drum turns slowly, about two to four times a minute. Inside are spiral blades, welded on like the thread of a giant screw. Turned one way, they keep folding the concrete down toward the closed front end. To mix a fresh load, it spins faster, about twelve to eighteen turns a minute. A hydraulic motor at the front, powered by the truck's engine, does the turning. On site, the driver reverses the drum. Now the same spirals screw the concrete up, out of the open back and down the chute. But turning doesn't stop the clock. The cement is already reacting with the water, and the mix slowly stiffens. So the delivery ticket carries a time limit, often about ninety minutes from water meeting cement. Slow on the road, reverse on site, and always beat the clock."
   }
  }
 }
