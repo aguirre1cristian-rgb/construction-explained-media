@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T06:38Z",
+ "updated_utc": "2026-12-13T18:26Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -204,6 +204,10 @@
   "dex3jU6mpvw": {
    "episode": "ep102-rfi-that-gets-answered",
    "script": "Two drawings show two different slab thicknesses, and the pour is in two weeks. Here's how to write the RFI that gets answered the first time. Under common AIA contract terms, the contractor reports a conflict like this to the architect as a request for information. First, check the documents. If they already answer it, you don't need an RFI. Next, give it a subject anyone can find in the log. Then cite the exact sheets and the spec section. Here, structural sheet S-301 says eight inches, but architectural sheet A-501 says six. Ask one question the designer can answer in a line. Which thickness governs at this bay? Add your proposed answer, so they can simply confirm it. Then flag the impact. Many RFI forms have boxes for cost and schedule impact, and \"to be determined\" is an honest answer. Here, the pour waits on the answer, so schedule impact is yes. Finally, put a real date on it. One industry report on RFIs says the word ASAP should not be used. It also suggests sending RFIs at least ten days before you need the answer. Subject, references, one question, your answer, the impact, and a date."
+  },
+  "EXjQmNMY4ts": {
+   "episode": "ep83-drawing-scale-mistake",
+   "script": "This opening is sixty millimetres long on the plan. So is it three metres wide, or six? It depends on the scale. At one to fifty, one millimetre on paper is fifty on site, so sixty millimetres is three metres. Read the same line at one to one hundred, and it's six metres. That's why the title block usually states the scale, and the sheet size it was drawn for. Now the trap. This plan was drawn at one to fifty on an A1 sheet, then printed on A3. A3 is half as wide and half as tall, so every line shrinks to half. The title block still says one to fifty, but the print is really one to one hundred. Scale the opening now, and you'd get one and a half metres. A quarter inch plan printed at half size has the same problem. There are two fixes. First, a graphic scale bar shrinks with the drawing, so it stays true. Second, the written dimension wins. Contract documents often say written figures govern over scaled measurements. And if a size isn't written, ask with an RFI instead of scaling it. Check the scale, check the sheet size, and trust the written number."
   }
  }
 }
