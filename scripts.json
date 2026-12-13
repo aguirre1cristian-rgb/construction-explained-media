@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-12T10:53Z",
+ "updated_utc": "2026-12-13T06:38Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -200,6 +200,10 @@
   "d6rGa0jMxhM": {
    "episode": "ep93-tottenham-split-pitch",
    "script": "This grass pitch weighs over nine thousand tonnes, and it rolls away in twenty-five minutes, revealing an NFL field underneath. It's Tottenham Hotspur's stadium in London. The grass grows in three steel trays, each the length of the pitch and over three thousand tonnes. They sit about one point six metres above an artificial American football field. But why split a pitch into three? Because it has to hide in a garage under the south stand. And two giant steel columns holding up that stand are right in the way. So hydraulic rams push each outer tray about a metre sideways, opening a gap for each column. Then the trays roll in on hidden rails, on five hundred and ninety-eight wheels. Some wheels have flanges on both sides, to keep the trays running straight. Others have none, so the steel can grow and shrink with the weather. Along the sides, the touchline edges drop to field level and steel flaps close, so the NFL field is flush and ready. Down in the garage, LED lights keep the grass alive, but not growing. So on NFL days, Tottenham's real pitch is parked under the stand, like a car in a garage."
+  },
+  "dex3jU6mpvw": {
+   "episode": "ep102-rfi-that-gets-answered",
+   "script": "Two drawings show two different slab thicknesses, and the pour is in two weeks. Here's how to write the RFI that gets answered the first time. Under common AIA contract terms, the contractor reports a conflict like this to the architect as a request for information. First, check the documents. If they already answer it, you don't need an RFI. Next, give it a subject anyone can find in the log. Then cite the exact sheets and the spec section. Here, structural sheet S-301 says eight inches, but architectural sheet A-501 says six. Ask one question the designer can answer in a line. Which thickness governs at this bay? Add your proposed answer, so they can simply confirm it. Then flag the impact. Many RFI forms have boxes for cost and schedule impact, and \"to be determined\" is an honest answer. Here, the pour waits on the answer, so schedule impact is yes. Finally, put a real date on it. One industry report on RFIs says the word ASAP should not be used. It also suggests sending RFIs at least ten days before you need the answer. Subject, references, one question, your answer, the impact, and a date."
   }
  }
 }
