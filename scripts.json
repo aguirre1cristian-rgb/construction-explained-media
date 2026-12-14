@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T18:26Z",
+ "updated_utc": "2026-12-14T05:16Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -208,6 +208,10 @@
   "EXjQmNMY4ts": {
    "episode": "ep83-drawing-scale-mistake",
    "script": "This opening is sixty millimetres long on the plan. So is it three metres wide, or six? It depends on the scale. At one to fifty, one millimetre on paper is fifty on site, so sixty millimetres is three metres. Read the same line at one to one hundred, and it's six metres. That's why the title block usually states the scale, and the sheet size it was drawn for. Now the trap. This plan was drawn at one to fifty on an A1 sheet, then printed on A3. A3 is half as wide and half as tall, so every line shrinks to half. The title block still says one to fifty, but the print is really one to one hundred. Scale the opening now, and you'd get one and a half metres. A quarter inch plan printed at half size has the same problem. There are two fixes. First, a graphic scale bar shrinks with the drawing, so it stays true. Second, the written dimension wins. Contract documents often say written figures govern over scaled measurements. And if a size isn't written, ask with an RFI instead of scaling it. Check the scale, check the sheet size, and trust the written number."
+  },
+  "C3_ojrOOQPo": {
+   "episode": "ep69-tower-crane-weathervaning",
+   "script": "A storm is coming, and this tower crane has been left free to spin in the wind. It looks reckless, but it's done on purpose. Why not lock it in place? While the crane is working, a slewing brake stops it from turning by accident. But a locked jib can end up side on to the wind. Then the whole lattice catches the gusts, and the force can exceed what it's designed for. So before leaving, the operator releases the slew brake. The trolley is pulled in close to the mast, and the empty hook is raised. Now the top of the crane works like a weathervane. The wind pushes it around until the jib lines up with the wind. Lined up, the jib shows the wind its narrow end instead of its full length. That's why the crane needs room to swing a full circle, clear of buildings and other cranes. Investigators have found cranes badly damaged where the brake was left on, or only partly released. So why not take the crane down before a storm? Contractors in Florida said that needs at least a week of warning. If it has to stay up, the safest crane is one that's free to turn."
   }
  }
 }
