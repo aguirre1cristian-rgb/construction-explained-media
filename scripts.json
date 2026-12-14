@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-14T05:16Z",
+ "updated_utc": "2026-12-14T19:15Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -208,6 +208,10 @@
   "EXjQmNMY4ts": {
    "episode": "ep83-drawing-scale-mistake",
    "script": "This opening is sixty millimetres long on the plan. So is it three metres wide, or six? It depends on the scale. At one to fifty, one millimetre on paper is fifty on site, so sixty millimetres is three metres. Read the same line at one to one hundred, and it's six metres. That's why the title block usually states the scale, and the sheet size it was drawn for. Now the trap. This plan was drawn at one to fifty on an A1 sheet, then printed on A3. A3 is half as wide and half as tall, so every line shrinks to half. The title block still says one to fifty, but the print is really one to one hundred. Scale the opening now, and you'd get one and a half metres. A quarter inch plan printed at half size has the same problem. There are two fixes. First, a graphic scale bar shrinks with the drawing, so it stays true. Second, the written dimension wins. Contract documents often say written figures govern over scaled measurements. And if a size isn't written, ask with an RFI instead of scaling it. Check the scale, check the sheet size, and trust the written number."
+  },
+  "vcHU2ETAl3g": {
+   "episode": "ep74-pm-vs-superintendent",
+   "script": "Pour day is tomorrow, and the rebar inspection just failed. On a general contractor's team, two people own this problem. The superintendent runs the site. They're on the job every day, directing crews and subcontractors, setting the sequence, and enforcing safety and quality. So the super gets the rebar crew fixing the bars, books the inspector again, and pushes the pour. The project manager runs the project. They usually work from an office, often across more than one job, handling the budget, contracts, schedule and owner. So the PM updates the schedule, tells the owner about the delay, and checks the subcontract to see who pays. Same problem, two halves: the work in the field, and the money and paperwork behind it. So who's the boss? On paper, the PM often ranks higher and may help pick the super. But many companies have them report to different people, and the best pairs work as peers. Their paths differ too. Many supers come up through the trades, from foreman to assistant super. PMs often start as project engineers, usually with a construction or engineering degree. Titles vary by company, but the split holds: the super builds it right, and the PM keeps the deal on track."
   },
   "C3_ojrOOQPo": {
    "episode": "ep69-tower-crane-weathervaning",
