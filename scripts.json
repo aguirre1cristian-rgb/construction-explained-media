@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T02:15Z",
+ "updated_utc": "2026-12-16T05:16Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -216,6 +216,10 @@
   "5ptV7XXKgjc": {
    "episode": "ep75-critical-path",
    "script": "Two crews on the same building each finish a week late. One delay pushes back handover, and the other changes nothing. The difference is the critical path. Many tasks can't start until another one finishes. In this fictional building, the foundation takes ten days, then the frame twenty, the roof ten, and the finishes fifteen. That chain is fifty-five days, the longest path through the job, so it sets the finish date. The parking lot also starts after the foundation, but takes only fifteen. It could slip thirty days before it touches handover. That spare time is called total float, and critical tasks have zero. So a week lost on the frame moves handover a week, unless later work speeds up or the sequence changes. A week lost on the parking lot just uses a week of float. But float runs out. Let the parking lot slip thirty-five days, and it finishes five days after the old date. Now it's the longest path, so the critical path has moved. That's why schedules get updated as the job goes, and why rushing a task with float won't finish any sooner. Find the longest chain, know your float, and protect the critical path."
+  },
+  "U0DnbwOm51g": {
+   "episode": "ep76-change-order-story",
+   "script": "The excavator uncovers a pipe that isn't on any drawing. Who pays to move it, and how does the price get set? Here's how a hidden pipe becomes a change order. First, stop and leave it alone. Under common AIA terms, the contractor notifies the owner and architect before disturbing it, within fourteen days. The architect investigates. If it differs materially from the contract documents and changes cost or time, the architect recommends an adjustment. Now the contractor prices the reroute. Labor, pipe and fittings, an excavator for two days, then overhead and profit on top. In this fictional example, that's eighteen thousand four hundred dollars, and three extra days. Contracts can price changes as a lump sum, by unit prices, or as cost plus a fee. Then comes the change order. It's a written agreement, signed by the owner, the contractor and the architect. It states the change in the work, the new contract sum, and any added time. And if they can't agree on the price? The owner and architect can issue a construction change directive, so the work goes ahead while the price is settled. Report it fast, price it in detail, and get it in writing."
   },
   "C3_ojrOOQPo": {
    "episode": "ep69-tower-crane-weathervaning",
