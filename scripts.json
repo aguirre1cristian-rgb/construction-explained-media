@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T20:18Z",
+ "updated_utc": "2026-12-20T01:19Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -228,6 +228,10 @@
   "pE418gcRggU": {
    "episode": "ep96-disney-artificial-mountains",
    "script": "This mountain is hollow: a steel skeleton wearing a carved concrete skin. It's Expedition Everest at Disney's Animal Kingdom, and it stops at 199.5 feet. Reportedly, at 200 feet or more it would need a warning light on top for aircraft. It starts as clay models. The final one is scanned into a computer model. That model sets the steel: a frame with tabs reaching out to where the rock face will be. Next come about three thousand bent rebar sections called chips, each with its own place. Over them goes lath, a metal mesh that holds the plaster. Then crews spray cement plaster in layers, and the clock starts. On another Disney mountain, each section was carved by hand while it was still soft, before the cement set too hard. Everest took more than thirty-eight miles of rebar and ten thousand tons of concrete. But inside, a roller coaster makes its track move and vibrate. So the mountain, the track and the yeti are three separate structures, each reaching the ground without touching the others. Then the tabs are cut off and the holes patched. Last come the painters: a base coat, then layer after layer of colour. From the queue it looks like rock. Inside, it's a building."
+  },
+  "wBeLi12MnLs": {
+   "episode": "ep85-why-rivets-disappeared",
+   "script": "A rivet goes into the steel glowing red hot. Its replacement goes in cold, with a wrench. So how does a cold bolt do the same job? In 1951, the first specification let one high-strength bolt replace one hot rivet of the same diameter. The secret is the squeeze. A cooling rivet shrinks and clamps the plates, but that clamp was variable and uncertain. A pretensioned high-strength bolt is stretched on purpose, to at least seventy percent of its minimum tensile strength. With the common turn-of-nut method, the crew pulls the plates into firm contact, then marks the nut and the bolt end. Then they turn the nut a set amount, often a third of a turn for a short bolt. In a slip-critical joint, the clamp is so tight that friction between the plates carries the load. The marks show an inspector that every nut was turned. A 1967 engineering paper found two people bolting could outpace a four-person riveting gang. But riveted frames are still in service. Inspectors hit a suspect rivet with a hammer. If it moves, it's loose. Washington State's bridge rules swap it for a high-strength bolt, one at a time. Same hole, same steel, but a clamp you can measure."
   },
   "C3_ojrOOQPo": {
    "episode": "ep69-tower-crane-weathervaning",
