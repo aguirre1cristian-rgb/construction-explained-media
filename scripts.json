@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T01:19Z",
+ "updated_utc": "2026-12-22T02:14Z",
  "scripts": {
   "WoWnJBPEO0E": {
    "episode": "ep11-citicorp-tower",
@@ -232,6 +232,10 @@
   "wBeLi12MnLs": {
    "episode": "ep85-why-rivets-disappeared",
    "script": "A rivet goes into the steel glowing red hot. Its replacement goes in cold, with a wrench. So how does a cold bolt do the same job? In 1951, the first specification let one high-strength bolt replace one hot rivet of the same diameter. The secret is the squeeze. A cooling rivet shrinks and clamps the plates, but that clamp was variable and uncertain. A pretensioned high-strength bolt is stretched on purpose, to at least seventy percent of its minimum tensile strength. With the common turn-of-nut method, the crew pulls the plates into firm contact, then marks the nut and the bolt end. Then they turn the nut a set amount, often a third of a turn for a short bolt. In a slip-critical joint, the clamp is so tight that friction between the plates carries the load. The marks show an inspector that every nut was turned. A 1967 engineering paper found two people bolting could outpace a four-person riveting gang. But riveted frames are still in service. Inspectors hit a suspect rivet with a hammer. If it moves, it's loose. Washington State's bridge rules swap it for a high-strength bolt, one at a time. Same hole, same steel, but a clamp you can measure."
+  },
+  "tNEY5NQe7wI": {
+   "episode": "ep109-chunnel-crossover-cavern",
+   "script": "Under the English Channel is a cavern the size of a cathedral, and trains run straight through it. It's not one tube: two single-track rail tunnels run side by side, with a service tunnel between. Normally, each rail tunnel carries trains in one direction. So what happens when crews need to work inside one? That's what the cavern is for. Twice under the sea, the rail tunnels meet in a huge chamber with track switches. There, trains can cross over and share the other tunnel, both ways on one track. That splits each tunnel into three sections, so only one has to close. In normal service, giant sliding doors between the tracks stay shut. The British cavern, about seven kilometres out, is roughly 160 metres long and 15 metres high. Crews dug it from the service tunnel before the boring machines got there. They opened it in stages: side tunnels, then the crown and the middle, sprayed concrete holding each part. In 2008, a fire stopped a train in the last section of one tunnel. Two days later, trains ran both ways through the other tunnel; within weeks, they crossed over only to pass the burned section. Those two rooms are why a repair under the sea can close one section, not a whole tunnel."
   },
   "C3_ojrOOQPo": {
    "episode": "ep69-tower-crane-weathervaning",
